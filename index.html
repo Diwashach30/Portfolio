@@ -1,308 +1,160 @@
-Here is a complete, modern HTML and CSS code for a single-page portfolio website tailored to your details:
-
-``` html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diwash Sharma Acharya - Portfolio</title>
-    <style>
-        :root {
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
-            --text-main: #1f2937;
-            --text-muted: #4b5563;
-            --bg-light: #f9fafb;
-            --bg-card: #ffffff;
-            --border-color: #e5e7eb;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-light);
-            color: var(--text-main);
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: var(--bg-card);
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-
-        header {
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 20px;
-            margin-bottom: 30px;
-        }
-
-        h1 {
-            color: var(--primary);
-            font-size: 2.2rem;
-            margin-bottom: 5px;
-        }
-
-        .contact-info {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 10px;
-        }
-
-        .contact-info a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
-
-        section {
-            margin-bottom: 30px;
-        }
-
-        h2 {
-            color: var(--primary-dark);
-            font-size: 1.4rem;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 5px;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .objective {
-            color: var(--text-muted);
-            font-size: 1rem;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 15px;
-        }
-
-        .skill-category {
-            background: var(--bg-light);
-            padding: 12px 15px;
-            border-radius: 6px;
-            border: 1px solid var(--border-color);
-        }
-
-        .skill-category strong {
-            color: var(--text-main);
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .item-list {
-            list-style-type: none;
-        }
-
-        .item-list li {
-            margin-bottom: 15px;
-        }
-
-        .item-title {
-            font-weight: bold;
-            color: var(--text-main);
-        }
-
-        .item-sub {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-
-        .badge-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            list-style: none;
-        }
-
-        .badge {
-            background: #eff6ff;
-            color: var(--primary);
-            padding: 6px 12px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            border: 1px solid #bfdbfe;
-        }
-
-        .references-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-        }
-
-        .ref-card {
-            background: var(--bg-light);
-            padding: 12px;
-            border-radius: 6px;
-            border: 1px solid var(--border-color);
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Diwash Sharma Acharya, website and mobile app developer based in Chitwan, Nepal.">
+<title>Diwash Sharma Acharya | Website and Mobile App Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f8fb;--ink:#132238;--muted:#53627a;--line:#d8dfea;--accent:#0b63ce;--panel:#0f2a4a;--on-panel:#eef5ff;--on-panel-muted:#a9c1de}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1521;--ink:#e8eef7;--muted:#a3b1c6;--line:#263449;--accent:#6cb4ff;--panel:#132a47}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.layout{display:grid;grid-template-columns:minmax(280px,34%) 1fr;min-height:100vh}
+aside{background:var(--panel);color:var(--on-panel);padding:56px 40px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:32px}
+h1{font-size:clamp(2.4rem,4vw,3.6rem);font-weight:800;letter-spacing:-.02em}
+.role{color:var(--on-panel-muted);font-size:1.2rem;margin-top:12px}
+aside a{color:var(--on-panel)}
+nav{display:flex;flex-direction:column;gap:6px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.contact{list-style:none;margin-top:auto;overflow-wrap:anywhere}
+.profiles{display:flex;gap:12px;flex-wrap:wrap}
+.profiles a{border:1px solid var(--on-panel-muted);border-radius:6px;padding:8px 18px;text-decoration:none;font-weight:600}
+.profiles a:hover{background:var(--on-panel);color:var(--panel)}
+main{padding:56px clamp(24px,6vw,88px);max-width:880px}
+section{padding:36px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+section:first-child{padding-top:0}
+section:last-child{border:0}
+h2{font-size:1.75rem;margin-bottom:20px}
+h3{font-size:1.15rem}
+.lead{font-size:1.35rem;line-height:1.55}
+.meta{color:var(--muted)}
+.timeline{list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 24px 24px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+dl{display:grid;grid-template-columns:170px 1fr;gap:12px 20px}
+dt{font-weight:600}
+dd{color:var(--muted)}
+.projects{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));column-gap:28px}
+.projects li{border-top:2px solid var(--ink);padding:12px 0 20px;font-weight:600}
+.plain{padding-left:20px}
+footer{color:var(--muted);padding-top:24px;font-size:.95rem}
+@media (max-width:800px){
+  .layout{display:block}
+  aside{position:static;height:auto;padding:40px 24px}
+  nav{display:none}
+  main{padding:40px 24px}
+  dl{grid-template-columns:1fr;gap:2px}
+  dd{margin-bottom:12px}
+}
+</style>
 </head>
 <body>
+<div class="layout">
+<aside>
+  <header>
+    <h1>Diwash Sharma Acharya</h1>
+    <p class="role">Website and mobile app developer<br>Chitwan, Nepal</p>
+  </header>
+  <div class="profiles">
+    <a href="https://www.linkedin.com/in/diwash-acharya-39746043a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/Diwashach30" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+  </nav>
+  <ul class="contact">
+    <li><a href="mailto:diwashacharya30@gmail.com">diwashacharya30@gmail.com</a></li>
+    <li><a href="tel:+9779865206691">+977 9865206691</a></li>
+  </ul>
+</aside>
 
-<div class="container">
-    <header>
-        <h1>Diwash Sharma Acharya</h1>
-        <p>Mobile App Developer (Flutter)</p>
-        <div class="contact-info">
-            <span>📍 Chitwan, Nepal</span>
-            <span>📞 +977 9865206691</span>
-            <span>✉️ <a href="mailto:diwashacharya30@gmail.com">diwashacharya30@gmail.com</a></span>
-            <span>🔗 <a href="#" target="_blank">LinkedIn</a></span>
-            <span>💻 <a href="#" target="_blank">GitHub</a></span>
-        </div>
-    </header>
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <p class="lead">I’m a website and mobile app developer at Pastel Software Solutions, building apps since 2022. I work with Flutter, Python and web technologies, and I like turning everyday problems into simple, useful software.</p>
+  </section>
 
-    <section>
-        <h2>Objective</h2>
-        <p class="objective">
-            A dedicated and proactive student striving for academic excellence and personal growth, aiming to graduate with top honors and recognition as one of the institution's most outstanding students. Committed to consistently demonstrating leadership, innovation, and perseverance in both academic and extracurricular endeavors.
-        </p>
-    </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li><h3>Mobile App Developer</h3><p class="meta">Pastel Software Solutions, October 2022 to present</p></li>
+      <li><h3>Mobile App Developer Intern (Flutter)</h3><p class="meta">Sarbatra Inc, June to September 2022</p></li>
+    </ol>
+  </section>
 
-    <section>
-        <h2>Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <strong>Programming Languages</strong>
-                Python, R, Dart, SQL, C, C++, Java
-            </div>
-            <div class="skill-category">
-                <strong>API & Web Development</strong>
-                FastAPI, REST API, Django, JavaScript, React
-            </div>
-            <div class="skill-category">
-                <strong>Libraries & Frameworks</strong>
-                NumPy, Pandas, Tkinter, TensorFlow, PyTorch
-            </div>
-            <div class="skill-category">
-                <strong>Databases & Version Control</strong>
-                MySQL, Firebase, Git & GitHub
-            </div>
-            <div class="skill-category">
-                <strong>Tools</strong>
-                Android Studio, VS Code, Jupyter Notebook, MS Office, Excel
-            </div>
-        </div>
-    </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul class="projects">
+      <li>CHAI GPT: smart tea shop order management system</li>
+      <li>Weather App</li>
+      <li>Save Supermarket</li>
+      <li>Student Data Visualization</li>
+      <li>Pomodoro Timer</li>
+      <li>Python Password Generator</li>
+    </ul>
+    <p><a href="https://github.com/Diwashach30" target="_blank" rel="noopener noreferrer">See my code on GitHub</a></p>
+  </section>
 
-    <section>
-        <h2>Work Experience</h2>
-        <ul class="item-list">
-            <li>
-                <div class="item-title">Mobile App Developer</div>
-                <div class="item-sub">Pastel Software Solutions | Oct 2022 – Present</div>
-            </li>
-            <li>
-                <div class="item-title">Intern Mobile App Developer (Flutter)</div>
-                <div class="item-sub">Sarbatra Inc | June 2022 – Sept 2022</div>
-            </li>
-        </ul>
-    </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Languages</dt><dd>Dart, Python, Java, C, C++, R, SQL</dd>
+      <dt>APIs and web</dt><dd>FastAPI, REST APIs, Django, JavaScript, React</dd>
+      <dt>Libraries</dt><dd>NumPy, Pandas, TensorFlow, PyTorch, Tkinter</dd>
+      <dt>Data and versioning</dt><dd>MySQL, Firebase, Git, GitHub</dd>
+      <dt>Tools</dt><dd>Android Studio, VS Code, Jupyter Notebook, MS Office, Excel</dd>
+    </dl>
+  </section>
 
-    <section>
-        <h2>Projects</h2>
-        <ul class="badge-list">
-            <li class="badge">CHAI GPT - Smart Tea Shop Order Management System</li>
-            <li class="badge">Weather APP</li>
-            <li class="badge">Save Supermarket</li>
-            <li class="badge">Student Data Visualization</li>
-            <li class="badge">Pomodoro Timer</li>
-            <li class="badge">Python Password Generator</li>
-        </ul>
-    </section>
+  <section id="education">
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li><h3>B.Sc. Computer Science and Information Technology</h3><p class="meta">Tribhuvan University, 2021</p></li>
+      <li><h3>High School</h3><p class="meta">Nepal Secondary School, 2017</p></li>
+      <li><h3>SLC</h3><p class="meta">Himalayan Secondary Boarding English School, 2015</p></li>
+    </ol>
+  </section>
 
-    <section>
-        <h2>Education</h2>
-        <ul class="item-list">
-            <li>
-                <div class="item-title">B.Sc. in Computer Science and Information Technology</div>
-                <div class="item-sub">Tribhuvan University | Graduated 2021</div>
-            </li>
-            <li>
-                <div class="item-title">High School</div>
-                <div class="item-sub">Nepal Secondary School | Graduated 2017</div>
-            </li>
-            <li>
-                <div class="item-title">SLC</div>
-                <div class="item-sub">Himalayan Secondary Boarding English School | Graduated 2015</div>
-            </li>
-        </ul>
-    </section>
+  <section>
+    <h2>Certifications</h2>
+    <ul class="plain">
+      <li>Frontend Web Development, CSITAN Chitwan</li>
+      <li>Basic AI Course, Technology Channel Pvt. Ltd.</li>
+      <li>Mastering Research Data Analysis with R</li>
+      <li>Python Course (3 months), Technology Channel Pvt. Ltd.</li>
+    </ul>
+  </section>
 
-    <section>
-        <h2>Certifications</h2>
-        <ul class="badge-list">
-            <li class="badge">Frontend Web Dev by CSITAN - CHITWAN</li>
-            <li class="badge">Basic AI Course by Technology Channel Pvt. Ltd</li>
-            <li class="badge">Mastering Research Data Analysis with R</li>
-        </ul>
-    </section>
+  <section>
+    <h2>Awards</h2>
+    <ul class="plain">
+      <li>Best Employee of the Month, Pastel Software Solutions</li>
+      <li>Winner, Bagmati Province Cricket Cup and Prime Minister Cup</li>
+      <li>Best Cricket Player of College</li>
+    </ul>
+  </section>
 
-    <section>
-        <h2>Achievements & Activities</h2>
-        <ul class="item-list">
-            <li>
-                <div class="item-title">Awards</div>
-                <div class="item-sub">• Best Employer of the Month at Pastel Software Solutions</div>
-                <div class="item-sub">• Winner of Bagmati Province Cricket Cup and Prime Minister Cup</div>
-                <div class="item-sub">• Best Cricket Player of College</div>
-            </li>
-        </ul>
-    </section>
+  <section>
+    <h2>Spoken languages</h2>
+    <p>Nepali (native), English (fluent), Hindi (fluent)</p>
+  </section>
 
-    <section>
-        <h2>Languages</h2>
-        <p>Nepali (Native), English (Fluent), Hindi (Fluent)</p>
-    </section>
 
-    <section>
-        <h2>References</h2>
-        <div class="references-grid">
-            <div class="ref-card">
-                <strong>Mukesh Lopchan</strong>
-                <p class="item-sub">Principal, Chitwan College of Technology</p>
-            </div>
-            <div class="ref-card">
-                <strong>Suresh Sharma</strong>
-                <p class="item-sub">Lecturer, Chitwan College of Technology</p>
-            </div>
-            <div class="ref-card">
-                <strong>Smita Sharma</strong>
-                <p class="item-sub">Project Manager, Pastel Software Solutions</p>
-            </div>
-        </div>
-    </section>
+  <footer>© 2026 Diwash Sharma Acharya</footer>
+</main>
 </div>
-
 </body>
 </html>
-
-```
-
-
